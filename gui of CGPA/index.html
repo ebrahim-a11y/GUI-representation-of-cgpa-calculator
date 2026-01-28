@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A premium GPA Calculator to track your academic performance.">
+    <title>GPA Calculator</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <div class="background-blobs">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+
+    <div class="container">
+        <header>
+            <h1>GPA Calculator</h1>
+            <p>Track your academic success</p>
+        </header>
+
+        <section id="setup-section" class="card fade-in">
+            <div class="input-group">
+                <label for="max-courses">Number of Courses</label>
+                <input type="number" id="max-courses" placeholder="e.g. 5" min="1">
+            </div>
+            <button id="btn-set-courses" class="btn primary">Start Calculation</button>
+        </section>
+
+        <section id="input-section" class="card hidden">
+            <div class="progress-bar">
+                <div id="progress-fill" style="width: 0%"></div>
+            </div>
+            <div class="status-text">
+                Added <span id="course-count">0</span> / <span id="max-courses-display">0</span>
+            </div>
+
+            <div class="form-grid">
+                <div class="input-group">
+                    <label for="course-name">Course Name</label>
+                    <input type="text" id="course-name" placeholder="Mathematics">
+                </div>
+                <div class="input-group">
+                    <label for="credit-hours">Credit Hours</label>
+                    <input type="number" id="credit-hours" placeholder="3" min="1">
+                </div>
+                <div class="input-group">
+                    <label for="marks">Marks</label>
+                    <input type="number" id="marks" placeholder="85" min="0" max="100">
+                </div>
+            </div>
+
+            <button id="btn-add-course" class="btn secondary">Add Course</button>
+        </section>
+
+        <section id="results-section" class="card hidden">
+            <h2>Your GPA</h2>
+            <div class="gpa-circle">
+                <span id="gpa-value">0.00</span>
+            </div>
+            
+            <div class="course-list-container">
+                <h3>Course History</h3>
+                <ul id="course-list">
+                    <!-- Courses will appear here -->
+                </ul>
+            </div>
+
+            <button id="btn-reset" class="btn text-btn">Reset</button>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

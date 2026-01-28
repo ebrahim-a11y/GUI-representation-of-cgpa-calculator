@@ -1,0 +1,17 @@
+[
+  {
+    "name": "Mathematics",
+    "credit": 3,
+    "marks": 88
+  },
+  {
+    "name": "Physics",
+    "credit": 4,
+    "marks": 72
+  },
+  {
+    "name": "Programming 101",
+    "credit": 3,
+    "marks": 95
+  }
+]
